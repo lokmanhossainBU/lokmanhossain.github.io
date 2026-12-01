@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Lokman Hossain · Educational Leadership</title>
+<meta name="description" content="Md Lokman Hossain — former headmaster and graduate research assistant in P–12 Educational Leadership at Baylor University, studying school leadership and responsible AI in schools.">
+<meta name="theme-color" content="#f4f5f2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f5f2; --paper:#fbfbf9; --ink:#1c2420; --muted:#5a6560; --line:#dfe3dc;
+    --accent:#1f4d3a; --accent-soft:#e3ece6; --gold:#b38a26;
+    --serif:"Newsreader", Georgia, serif; --sans:"Public Sans", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:72px}
+  body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased}
+  a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px}
+  a:hover{color:var(--gold)}
+  .wrap{max-width:780px; margin:0 auto; padding:0 24px}
+
+  /* Nav */
+  header.nav{position:sticky; top:0; z-index:10; background:rgba(244,245,242,.9); backdrop-filter:blur(8px); border-bottom:1px solid var(--line)}
+  header.nav .wrap{display:flex; align-items:center; justify-content:space-between; height:60px; gap:16px}
+  .brand{font-family:var(--serif); font-weight:600; font-size:19px; color:var(--ink); text-decoration:none; white-space:nowrap}
+  nav{min-width:0; max-width:100%}
+  nav ul{display:flex; gap:22px; list-style:none; margin:0; padding:0; overflow-x:auto; scrollbar-width:none}
+  nav ul::-webkit-scrollbar{display:none}
+  nav a{color:var(--muted); text-decoration:none; font-size:14.5px; white-space:nowrap; padding:4px 0; border-bottom:2px solid transparent}
+  nav a:hover, nav a.active{color:var(--accent); border-bottom-color:var(--accent)}
+
+  /* Hero */
+  .hero{padding:88px 0 40px}
+  .eyebrow{font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); font-weight:600; margin:0 0 18px}
+  h1{font-family:var(--serif); font-weight:500; font-size:clamp(34px,5.6vw,52px); line-height:1.12; letter-spacing:-.01em; margin:0 0 24px}
+  h1 em{color:var(--accent); font-style:italic}
+  .lede{font-size:18.5px; color:#333d38; max-width:660px; margin:0 0 26px}
+  .links{display:flex; flex-wrap:wrap; gap:10px; margin:0; padding:0; list-style:none}
+  .links a{display:inline-block; padding:7px 14px; border:1px solid var(--line); border-radius:999px; background:var(--paper); color:var(--ink); text-decoration:none; font-size:14.5px}
+  .links a:hover{border-color:var(--accent); color:var(--accent)}
+  .links a.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+  .links a.primary:hover{background:#163a2b; color:#fff}
+
+  /* Journey panel (replaces the code demo of the reference site) */
+  .journey{margin:44px 0 0; background:var(--paper); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+  .journey-head{display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px; border-bottom:1px solid var(--line); font-size:13.5px; color:var(--muted)}
+  .journey-head strong{color:var(--ink); font-weight:600}
+  .stops{display:grid; grid-template-columns:repeat(4,1fr); position:relative}
+  .stops button{all:unset; cursor:pointer; padding:16px 14px 14px; text-align:left; border-right:1px solid var(--line); transition:background .2s}
+  .stops button:last-child{border-right:0}
+  .stops button:hover{background:#f1f4ef}
+  .stops button[aria-selected="true"]{background:var(--accent-soft); box-shadow:inset 0 -3px 0 var(--accent)}
+  .stops .yr{display:block; font-family:var(--serif); font-size:22px; color:var(--accent)}
+  .stops .rl{display:block; font-size:13px; color:var(--muted); line-height:1.35}
+  .stops button:focus-visible{outline:2px solid var(--gold); outline-offset:-2px}
+  .lesson{padding:22px 22px 24px; border-top:1px solid var(--line); min-height:128px}
+  .lesson q{display:block; font-family:var(--serif); font-size:21px; line-height:1.4; font-style:italic; quotes:none; margin-bottom:8px}
+  .lesson span{font-size:14px; color:var(--muted)}
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:22px}
+  .stat{padding:4px 0}
+  .stat b{display:block; font-family:var(--serif); font-weight:500; font-size:34px; line-height:1.1; color:var(--ink)}
+  .stat small{font-size:13px; color:var(--muted)}
+
+  /* Sections */
+  section{padding:64px 0 8px}
+  h2{font-family:var(--serif); font-weight:500; font-size:32px; margin:0 0 8px; letter-spacing:-.005em}
+  h2 + .rule{width:44px; height:3px; background:var(--gold); border:0; margin:0 0 28px}
+  h3{font-family:var(--serif); font-weight:600; font-size:21px; line-height:1.35; margin:28px 0 6px}
+  .about-grid{display:grid; grid-template-columns:1fr 210px; gap:40px; align-items:start}
+  .portrait{width:210px; height:210px; border-radius:50%; object-fit:cover; border:6px solid var(--paper); box-shadow:0 0 0 1px var(--line), 0 10px 30px rgba(31,77,58,.12)}
+  .portrait-cap{font-size:13px; color:var(--muted); text-align:center; margin-top:10px}
+
+  .beliefs{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:8px}
+  .belief{background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:20px}
+  .belief .n{font-family:var(--serif); color:var(--gold); font-size:15px}
+  .belief p{margin:6px 0 0; font-size:15.5px; line-height:1.55}
+  .belief p strong{font-family:var(--serif); font-size:18px; font-weight:600; display:block; margin-bottom:4px}
+
+  .tags{display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; margin:18px 0 0}
+  .tags li{font-size:13.5px; background:var(--accent-soft); color:var(--accent); padding:5px 12px; border-radius:999px}
+
+  ol.pubs{padding-left:0; list-style:none; counter-reset:p}
+  ol.pubs li{counter-increment:p; position:relative; padding:0 0 0 48px; margin-bottom:18px}
+  ol.pubs li::before{content:"[" counter(p) "]"; position:absolute; left:0; top:0; font-family:var(--serif); color:var(--muted)}
+  .pub-title{font-family:var(--serif); font-size:19px; font-weight:500}
+  .status{display:inline-block; font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); border:1px solid #e6d7ad; background:#fbf6e8; padding:1px 8px; border-radius:4px; margin-left:6px; vertical-align:2px}
+
+  .job{position:relative; padding:0 0 30px 28px; border-left:2px solid var(--line); margin-left:6px}
+  .job:last-child{padding-bottom:4px}
+  .job::before{content:""; position:absolute; left:-8px; top:6px; width:14px; height:14px; border-radius:50%; background:var(--bg); border:3px solid var(--accent)}
+  .job.current::before{background:var(--accent)}
+  .job-top{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:baseline}
+  .job h3{margin:0}
+  .dates{font-size:14px; color:var(--muted); white-space:nowrap}
+  .org{color:var(--accent); font-weight:500; margin:2px 0 8px; font-size:15.5px}
+  .job ul{margin:8px 0 0; padding-left:20px}
+  .job li{margin-bottom:4px}
+  .reflect{margin:12px 0 0; padding-left:14px; border-left:3px solid var(--gold); font-family:var(--serif); font-style:italic; color:#3c4742; font-size:17px}
+
+  .bg-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px 40px}
+  .bg-block ol{padding-left:22px; margin:8px 0 0}
+  .bg-block li{margin-bottom:10px}
+  .bg-block li small{display:block; color:var(--muted); font-size:14px; line-height:1.45}
+  .bg-full{grid-column:1 / -1}
+
+  .contact-card{background:var(--accent); color:#eaf1ec; border-radius:16px; padding:36px; margin-top:6px}
+  .contact-card h2{color:#fff}
+  .contact-card a{color:#fff}
+  .contact-card a:hover{color:#f0d68f}
+  .contact-card .big{font-family:var(--serif); font-size:24px; display:inline-block; margin:6px 0 18px}
+  .contact-card .row{display:flex; flex-wrap:wrap; gap:22px; font-size:15px}
+
+  footer{padding:48px 0 56px; color:var(--muted); font-size:14px; text-align:center}
+
+  @media (max-width:720px){
+    body{font-size:16px}
+    header.nav .wrap{flex-direction:column; align-items:flex-start; height:auto; padding-top:10px; padding-bottom:6px; gap:2px}
+    nav{width:100%}
+    nav ul{gap:18px; width:100%}
+    html{scroll-padding-top:96px}
+    .hero{padding-top:52px}
+    .stops{grid-template-columns:repeat(2,1fr)}
+    .stops button:nth-child(2){border-right:0}
+    .stops button:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .stats{grid-template-columns:repeat(2,1fr); row-gap:14px}
+    .about-grid{grid-template-columns:1fr}
+    .about-grid figure{order:-1; margin:0}
+    .portrait{width:150px; height:150px}
+    .portrait-cap{text-align:left}
+    .beliefs, .bg-grid{grid-template-columns:1fr}
+    .contact-card{padding:26px}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Md Lokman Hossain</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- ============ INTRO ============ -->
+  <div class="hero">
+    <p class="eyebrow">P–12 Educational Leadership · Baylor University</p>
+    <h1>Schools rise when their leaders do. <em>I study how that happens.</em></h1>
+    <p class="lede">I have spent seventeen years in education, nine of them as headmaster of a school in Dhaka, Bangladesh. Now, as a graduate research assistant at Baylor University, I study how school leaders build places where teachers grow and every child is seen, and how artificial intelligence can support that work responsibly.</p>
+    <ul class="links">
+      <li><a class="primary" href="mailto:lokman_hossain2@baylor.edu">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/md-lokman-hossain-ma-ab5344340/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://lokman-portfolio-backend.onrender.com/public/uploads/2cd6b5dd-4f45-421b-b539-3fa48bdb7ef2.pdf" target="_blank" rel="noopener">Download CV</a></li>
+      <!-- Add when ready: <li><a href="https://scholar.google.com/...">Google Scholar</a></li> -->
+    </ul>
+
+    <div class="journey" aria-label="Career journey">
+      <div class="journey-head"><strong>From classroom to research</strong><span>Tap a year</span></div>
+      <div class="stops" role="tablist">
+        <button role="tab" aria-selected="false" data-i="0"><span class="yr">2009</span><span class="rl">Lecturer in English</span></button>
+        <button role="tab" aria-selected="false" data-i="1"><span class="yr">2011</span><span class="rl">Senior Teacher</span></button>
+        <button role="tab" aria-selected="true"  data-i="2"><span class="yr">2017</span><span class="rl">Headmaster</span></button>
+        <button role="tab" aria-selected="false" data-i="3"><span class="yr">2026</span><span class="rl">Researcher, Baylor</span></button>
+      </div>
+      <div class="lesson" aria-live="polite"><q id="lessonText"></q><span id="lessonWhere"></span></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>17</b><small>years in education</small></div>
+      <div class="stat"><b>9</b><small>years leading a school</small></div>
+      <div class="stat"><b>4</b><small>institutions served</small></div>
+      <div class="stat"><b>325</b><small>GRE score (of 340)</small></div>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <h2>About</h2><hr class="rule">
+    <div class="about-grid">
+      <div>
+        <p>Being part of education was a dream I carried for a long time. It came true when I became the head of a secondary school. As headmaster of Novation Model School in Dhaka, I led teachers, managed budgets and staffing, worked closely with families, and tried every day to make the school a place where children felt safe enough to be curious.</p>
+        <p>Those years left me with questions I couldn't answer from the principal's office. Why do some leadership choices change a school's culture while others fade? How can a school in a developing country build strong learning with limited resources? And now that AI is entering classrooms, how do we make sure it serves every student fairly?</p>
+        <p>I came to Baylor University to look for evidence. I work as a graduate research assistant in P–12 educational leadership, I am preparing for doctoral study in Educational Leadership and Curriculum &amp; Instruction, and I hope one day to lead a K–12 school in the United States, bringing back what I learn to schools in Bangladesh too.</p>
+      </div>
+      <figure>
+        <img class="portrait" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAFoAWgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD659/SgAflzR+fvQMenAoAABn680e9NP8A+qgH9KAFz82eKTkY/KlHT9aCccUAAyKCcLzSZ6dD2x6msTxJ4gh0v/RrdRcXpHEY5Ce7H+lAGjqepWmnW5nu5Qi9FUDLOfQDqa5K/wBX1HWGMMQa0s242Bvmf/eP9Kp2treX919qvZmmkb+I9APQegro7OxSL0pXHsVNM0iKNBlAPpWtDapGOBUsahRgDinj/PtRcQoGOMUvBFQXlzFa+QZ3CJNIIg5PG49PpUzLkMM49aLjsY7agp1W7s1bLxGMBfZh1/PIrhPiLrsv2HVLaGEqYRsdyfmUAqSB65ya0vGEpsr6G8Z47diRbSyMcEsMtGc+nUGuKur99bub2yS6H2iNzKh25/eOuCpHpkEflWU5GkUil4j8UTXLw2VjN9jlkKyxzsdu0AADA9ea5bxH4vg0QNYRkveNj7RNMwcsysfmJ9/7tc94g8SW6pNEwniuYXCAHO6JlByP93NeZazrk0xDXEoLx8E98n19ayNOWxs3fiq5m1a51N59kzFs49T3NZo1+d51kDKJYmDK3ofb8q5ebUl2zTDLbTtG0cFj71h3OpXG8JH80/6JVqF2Tex3Gr6xe31w9zJMEDAhnY8kn0Has6C9dF2QzLOVH3s4AzXO6bAkqie/macZ4Tdjn3q9NeM6rDZ24KgfwcKPqarlQXuagvGXc0t0pc9VB6D1qCW7RwqpIQx+5yOKyYVjQn7RcK7nOY4+/wCNSCTYozFtUjIDEkmjlJL8TFHBWRlcdGd80SXews2XuDnu3y5rDkuQtxgSwqF+bhuR7Uy6mR5hLDMAx6pk/pT5QudHbXk6uAr29qp6gjJrpPD+s32lalbXaXMjMCCR5mFIyDyR0Febie73Y8qYL1yOTWjptzLIjYt5EbrvY5P5UtgufZ/w6+N+lNarbeIb7ay8Fm+ZwfYjtwOvNez+HNc0jxBYi80i+huYyMsEPzJ9R2r847C5uYnBjlikB6KVxzXp/wAJfifq3gzWo7t1W4hciOaFmGHTvg+o9aOYXLc+4sZHIpPwrn/A3jfw94z05brRb5XfHz2zkCVD34PUe9b7sFzkn8q0uQ1YRsYOap3drFMpG2rRJzSDmgLHJ6jpDK++NTkHII6j3Bq1pHiG4s3Fvq+6SLOFnA+Zf94d/rXQSRKw5ArK1HTVlRiB19qdgN+CaKeNZoJUkif7rKeDUn8JGa8/t31HQ7wyWrFoz9+Fvut9PQ12Oj6na6nAZIGw6/6yM/eU+/8AjTAvHOd2e2KAOPrRjA70HrxQIUjjNJSk8Ef5xSdgaAFGMe9IOTzS0mck+vagBenNFIOnTjtRQBOAT/WlPXPY03nI9zS5zzQA0nDZ/Ck6dRSkAnnvS8dT19KAAH0GaTGTgck9h/OlwSAAASe1ct4l12SS5bS9LkH924nXt/sqaAJ9f14pK1hpbCS4BIlmHKx+w9T/ACrK0vRTnzJgXYnLM3JJ9TVrSdNRFVtmMdfWtyNAi4XpSGQwW0cS4AFTgAU4gEZpMUMQEDjFJ3GKQ5qC8lkSJmjRXYDOGpPQLGT4uPmWRt2YeWw+cOuVbHQMK5DRPF5tvNspNUSKaEKPKuJBIrY7huvTtWh4g1UTEM2ox6eY1JHmR8kf1HvXiXj2/wBJFxunvNKlZgXlWBmAlHZWA6H0rKTZrFdz0D4ieJ4tRto2JhntQ+xvIcOSR3KnkYNeJeI9Xgtb/wC0jUJEE2S4t5BGykcB19c91rz7WdfiinkayedYiSQQ5BH+zz1GK5uG9e6uQss3mxKMKGPTPasr3NowSNTxPrt9d6w13NI3EYV5WbllHAB98VzTSXF7FLJljvdVhHf3zU4tp5iwYsys/K54rV0uCGzZRImSv3c9z607pD5WynLZSw28dnCQZMZJ7JnqazZ7BEkW2U5jBO9weZDW3ezTeWywKOT85A557VmTxzDed3zDpQqjK5UVmCGVlP3e4XqfakuLiSbKMRHEnAReAKevkeYAW8s7efc0x7C6dgsCgxnnG4ZrRMiUbEPmlQVt0IyPmbcOn1qGYPKpQOm5upY7mP09KSW0uRJtuMAE4Ub+B+AqUWMUJz5wbA6JwR+NVdIxauVPsCA4eUDirEOmOMPhXz025JFKLePzM7QoI6gZqeArGQQZgwOFwn3qd2JRHo0kbZZShHov8802e7uGYHAGOhOOaGupt2JmyAejJTT5czHy5om9nXGKQ2iWLUpUIVwyD1IFbljcmZfkaPAH32PSsBVEaYdxn0AyDU9vOsUZVC8cft0JpNApHoOg+JZtDmjubO8u1nibckkWR5Z9Qa+rfgp8Y9O8X21tpesTi31pjsjLptS5+no3qK+FF1S5tmLTI08bHCsj4I9sV3PgjXbizube8ghmltY5AxS5j+UMe+eo+o74NNKwPU/Q/gD3ozXA/BfxtH4y8MeZKwF7ZkRzjfksP4X98+td6oz0IrQgXFLtyOeaXHPal9waBFK8skkBJUc9q529sZ7K4W6s3McqdCO49D6iutJqC4t1lU5APFMLkXh/WotRXyZV8q8UfNHn7w9VrX7A/gCPbrXF6rp0sMouLcmORDlWXqK2/DmtLqK+RcAR3qdR2cf3loEbPGKPwpoPHTApQT0/OgBw6cim564oLdKXHpQAn44opQPX8KKAJO+fSnY96QenrSjpQAAAjB7mk5OGxknj60o9z9KxvE2rtp9usFthryZfkz/AvTcaAKHivWnRv7KsH/fsP30i/wDLMHsPeqmhaWsaKzLz2pui6ZtJklBd2O5mJ5J7mugjjEahQKTGPjjVF4p+BjrTOc0uTnpRYGOGO1KabmnAilYQu3I6Vg+NNa03QtMefULiJCV+SJvvSewHet/DOpCEBj0JGQK8R+Lug273FzrGsapcxw26bMtPuZ2Y/wAI6Cpm7IuCueU/FL4k3GuyTW+mW62dsg2AAAMPUlu2fSvD9Uvj5xee5eJnzlFz+XuK77xZd2riSK0AtrGEn5DzvI/iY+tcHAq6hPJJFFv5ADkZZifT0Fc7lY6YwuZ9us93OHgjkC55L8g/hWra6SEImdBFznGeK7TQvD222Dyp83HBFdCvhuIqvmICfQjIrmnWOyGHueaNb9ViiZl65YVTuIHHJUnPHTqPSvTL3R/K+ReBnv8AyqnJoDSON0Y54xjIFZe3sbfVjzeRlVg6h1ccEbarvDPIWjMRUN0bH869RfwxldpgyPXAFZOr6KqI0UMDTv02Rg5/OqWIRLw0jzWZNmd6DzF4yaqSXFy5xDhie4HSuyn8P3wy9xD5TDjbjJA96gg0qKMvHGiyPnHyitViImX1eTOJSKYzGSUNvXnJqaQs6/MRg+h5rtZ9JWI5kiWQkd16Vm39iEG1bUHHUocYq1XTIeGaOdFqAmZJD0yNlIrbV2RPOS397gVsjT5kcF1IXH1FQajGtucOm9SOCpwAa2jUuYSpNFK1JkVvNz5g5DZ9O3NV710lBCxneP4iKveU7OrAFSRlcnINMuETDBkVW/3SKpS1M3DQzraWQNtkyVPAGcVoQxRuDs6DkktzVTAdiAGGB1zVi2jdk2GUx7v4sZ/WruRylhlRWHlDbJt5AfH41Z0w3oucPM0iHgiXOMVVs4Vt51jnmDFuAGyPxzW5FCi7o5dqfLnBk+/7g0mxJHsH7O/jBvDXjWwN3KUs7ki3mx90oxwM/Q4P4V9rsoUkDkdj6jtX5j2F3LpN4IZC8tuecgncmf519/8AwJ8UP4s+F2lajcSrLdQqbW4YHO5k4z+Ix+VVGQpI7fAz1ppwOBSkg001VjMXAFAxSA0ufaiwENzCsikEda5rVdOkikE9szRyJyrL1U+1dUainhWRDleMU0BX8PasNSiZJcJdxYEi9M/7Q9q1z375ri9Qt57G7W9tDtkQ5BPQ+oPtXUaTfw6lZrdRHGeHB6q3cGmBcooHSgED8KAF7/TpRQM9TRQBIOhFLR1OKB146+vpQBX1O9h06yku5z8qcKo6u3YCuS06Ce/vJL67O6aVsk44A7AfTpTdUvjrWs7YyfslsSsWejHu3+HtXQWMCwxAY+n+NIaJYYhGhFOI55pxODSZNMQmc0c0v0o+tACHp1NB9s0HpSA80MAknjgjaWZgqICS3pXxz8c/HcmveJWsYh5UFu7KI0HI56n39q+m/itrb6B4A1bU4QpuI4SLcFsfvDwv9a+DLi5kLz3s0vmuGLNJ1ySTk/U1hN3Nqa0KniK+aTy7dHJDEIsYblj713vw68K7bdJLkBpT1JHT6Vx3w901dY183U6hwhO1ccAete+aLapCqYUKAPTvXBialtD08LSvqJFYRwxLhAAODjipjArbjjA7H0rSdAV+YcHnmq/2VGYrlsHnbu4rgcj04xMe4tDM27GwDp/tH1pkVsOkhAb1rd+z5cdeOxqxHZqQMoOawlNnTGCOcmtQ64bAA6e9QHS0b5iGYdMLmuwGmg8CNfwp/wBi2jAjPrWPOzX2aOPfwzBdwHzy0SnovQke9Ymp+FILM7reL9wzASYGfxzXqEMaKnT5j2xUd3HHgIyIwPRWHWmqr7idJdjye70hZgu9UCdAVGM1l3eirEjI8O/rv78V6xLpUYBDx7oQOy52/wD1qzbrTIjjywpLcYxxWiqPuZunFnk0mkEBCUV09vT/ABrK1PSogphKsVPI/iIr1mbS4C+zC7+hBHI+lYep6GEkJhcA9/UiuuniLdTkq4VPY8rOmiVTFhFlj5XORuFNeyTHzqrA/eUnp+dd/e+HlZQ0bBWxn7uD+dYN3o14kwSaQLzzuGePrXVGumcssM10OIu9OjE37s7GPYMMEUq2hiBLgEdxjOK7SHw9AzZAM7Z5zyR9Kbc6MsTbIl3HrgjFaRxCMZYVnCS2zRuQHDDg4b0+tWUvrRofImhOANrbun1B7Vs3umzBS0YLbQduKwCHWWSOWJSmNrn1966Y1OY4atNwZoreG2Ajm/0i1wByMug/qK+lv2MNdWC/1TQY5kksr8C5t2HRZlGGX2yuTj2r5U0+dluGtp3VnT5cnuO1e1fs13F1oPjiDV4UxpnmLHeNniHecLJ+ZwfY1qtDn3Pt5T9Tjjmng+1Iqnng+vWncjsa1RmGaPwNGaTNMBfzo/Kk96BycUAVr2BZkYcYI/KudtpZND1MzqpNtIdsyDpj+8PcV1WB0xWbq1mJYjwDxQBtpIjxLKjBkcblYdxTmwDg/jXM+E70wTtpFw5AJLW5P6pXTL156EUAC+1FOONucUUASc5zyOM1g+MtRa3tV062OLm6GCV6onc/U9K3pWSOJ5JG2xqu5j9K4m136nqk1/KDiRvkU/wr2FDAu+H7BYY1JXGQCPpW2OBgVHAmxAMGpTkUkDGnrSUpPNITTAXJHQ0ZNNzRkUALnNG3PGaBg809R3oA8f8A2qb9LP4XSWxRzLe3CxRsBnbjkn9a+MNbXyv9ERgFhUNIVH3n9Pwr7D/bA2jwDZTHgW9w83B7hRivkloRdLb7sEld7sB95ia55OzN4K6SO4+E2nRw2olVPmkYsxxXqkICIoxkVy/gWwWDTIVHBKjIxXWBQo29q8jESvI9/CxtANzEc9M1LG3fHNM2inAYxXHKR3RRPGAR0yav2kYxk84qnHwOKv2/KisZGyiW0G5QQKXyCzHNSQINo61Oi81Fi4uxALReCaZNbROcgZI6VpLt281EUUngUWHdsyvsWchWKnvUE1gmWYqA5H8PTNbhj29Kb5G8k7cmhsFFHL3WmiTG6BCQMqygZ/8A1VWXTvkIkhUOe5Ax9RXWtbDbnjrRsQAggYx0FK7Bo4m/08NjYgb+EtjtVC7023dSskAORj5hmu7uYYwNwxWVdwphgO9WptEclzhp9KtyAUjGRxuUAYqhdaKkxG8D5fTrXYT2q787SPcVWkhKscGt4VGZTged6p4e8su8K5B5ZT/SvMPFNu9hqBYAqWB6jr9a+h7+3VojgcEc8V5b8UNGWa1llVcsF3Djriu3DVfeszzcXRvF2PKLmJjdRXaLt3EKwz0Ir6J/ZmYyavc2PlCRNS06a3ZOxkxlQfyr5+iw1qAuQVkG7J/KvpT9kK1+3eIHLspe3t2YDvv3AA/iCa9hO54DVj63tYvIsYIslvLiVMn2ApScDrTnOTknPYn1phPNaoyDP1o/GjjvRwelMBPxpeKT6daWgAHPWkdAVIPSlXrUjcelAHLa/aOrCeElZEO5W9D610eiXyalp0dzgCT7si/3WHWoryFZI2BGaxNGn/svWjBIcW90Qrf7Ldj/AEoA60n0FFKuc9Pw9KKAMDxrdu8cOlwsd0x3zY67AeB+JqXSYBFAowOlZVpI+p6lNfOP9Y3y+y9v0ro4kCoB7Uhhnml696SimIQ9aXFBpM0AFHFBOaM0AAI709dp9aZS5I6UAeU/ta6ct78Hb24Td5tpKjrj+IHgg18ewLJ9jsH74GfbFfdnxcsF1X4Z6/ZyDIFm0q/7ycj+tfCNhPGbDdyFQZUHqAelc892dFNnuPgjMtiknG0KFH5V0EgUD3Fcz8N5N/h6Fs5yAf0rqGBK8ivErL3mfRYf4EVlYhsdqlR/mwRTo48t0+pq1HAvWuSR2QegW439q0bWNgckcVXhTb0rQtgduAOKzbNlqSREg4JqynUVW2HrzmlSQq2DSuUkXMcUcnleKaJFwOakjIbnNIY0kjOaBKcYpJzjoearmTmgRPI/y1UlPHBpWkJPtUW/J+tMRFLINuO9UrrBTir0sYIJqvKgxikg5jJkPyYxVcoGyTV6dV6YquFHpWsDOoyhqCKtvkceua8/8YhSsit0KEgV6RexM9u6qMnFeVeOLsR3DxN0ANdlBXkjgxLtBnlCxJBPcRuBsk7+mTX0F+xWt4vjydIdrW0duRcHvsHQ/wDfWK+e9ZUkAocEt/Lmvof9gqC4k8Q65dlX8mOzEZJ6b2Yf0zXuQWh85No+uGPOMj14pKOKK3MBeKMCkpeaAEpaKKACkz70po4PagAJyCKwfENmJULKpzjtW9UN1GHjOR7GgBfDt8b3TUd8+dH+7l+o7/jRWLo8v2DXTCTiK5G323Dp/hRQBb0K2MVspI7flWt9Kjt4wkWAMZqWgBgooFFABRiiigAxRRS4oASkOPWl5pD9KAMvxMHPhvVVjQO7WUwVSM5O01+dvleVdG03cOF/A4r9I+CwDgFScMPUHg18J/GTw0fDfxK1myiUxwpMZYsjHyN8y49gDj8Kwma02d38JcP4YPfy5StdqoGwADrXB/AnbNoWpLuz5ciE/iK78lFUntXj14+8e9hp+4hEU7umBV+3i3AA8ZrIn1CKGIscnnj1JqTTtTldwr4QHtkZrjnBs7Y1EjbWADjvU8SsowOaitbhGwxlQD61pw+QVyJEb3zWLps2jWRVyQvTmoiNxyBzV8xKRkYIqMQAnK/jUOLRuporqMj3FPDleBViOFc/zpskO48CnYfMitJJuwDxUYOTVmSAgAkUscAzyOKTQXRVAJPApnltnIFaws1OG6fU0GO3wSXUY6801G5nKokZbIe4qGSHswxmrl7e2kJAR0kPcZrN1K/gMBMLgkdFB5rVUpGTrIrXMS81RlOzOKhTUjKvPAJxn3qF7qPftaQAk04waJlUTLWdy59a8Z+Mcb2moy4ACvDvXH617HAxJAxwa8u+PCMs8D44+zsK7cP8aOLFO9NnjVz+8kMW752AK/XFfYv7FWmva/Di+vmtxG11fFVfH31Qf0Jr45mRm1CYZwQo5zwMdK++v2atMbTvgn4fV2LNcxtdHPbe2cfpXtxPnJnow6D3p2KQA+1OxWpAmKKMUuKAEpfwpKX8aAEooooAO9DDg/SjvTsUAc7rsLKRLH8rod6n0PrRWrqMIkjYEZ4ooAuqflHalzTe9LQA0UUCloASiilwaAEopcGkoAKDyelFKvXPTnr6UANK9P5HpXgH7Ynhvz9H0zxXDCTJC/2O6YL/AANkoT+ORXr3jzxhp3hS3h+0bZLu5/1UROB9WPpXDeIfHNjruhXmh+I9GEumX0RikltSdyDs4B64ODwRXLVrwTtc6qeGqOPMkeK/s9yyfZdbgdQu3y2x+JruNTkIwqscMOQK4z4L2DWeveI7VJZJESNdrlSN4DthvYkc4rtrmE85zwa83ESXNdHrYZPlsznJ/tTynYCijjk5JrL1LUBasRKz8csEX+tbGtapbaZbNcS9vlwv3iewrz/WNWuru4A1Kae2adgYNOtY90sg7bvT/wCvWcPeZrUi4q5cuvG13ExCttjU47ZFJY/Ee4jYYumYZ5JHSuW8WXEfh+5W2vfChlkljEuyadi6oemcdOao2tzoE7WsOq+HdR0lboFo5YpCyuM4yAeoyCK6nSVtji9o+bQ9s0bx7PPCGhkjlxwQXzXWaX4leQK7AA/xLmvEbfwxLbuLjTb4zwA4znYyn0Iro9NhvoSrJdOX6MGrgrRiejRcmrns1tqqs5yygEZzmrKXalxgjHrXA6LFdyoCz/P9a3WguYrUjPzEdK5XY603Y373UUVCARwOKy4tXbc25doA4z3rm7+7vo8iRG2gc4rldT1XUQ/lICoHfJqoJNkSlJHZ674ue0R3kkWID7qlufyryvxT8UdQjnaK1YMP72e3rUWo6bf6vch5Lh5HzhdpyfwFZepeHvDujL9o1mWSZicCGP8AePk+uOh/Gu6jCBxYhzFi8d6hc9HeSTPT0rWt/EN7OqtiVZT/AB9MVyia54as4ZpYfDepiCKQRvKHK7SfXjvWoNVtII0kifUdOWRd0AvoQ8Lj2YV0SjZbHPC/VnWW+o3yMC6Odw+bBB/GtCRb6YCUIxB64Fc5pfiFlCRalaxwFv8AVzRHfE/0I6V1+nyO+2SNxgjIXPFcsmk9TqUW1oa+ku7Qo0mdwGDmuC+PeRp9s+P4GB/MV6BZGRpFRsHPPy1xXx9s5W0ixZOWLMgXuSRTpNe0uKsm6bR5L4S0h/Efi620i0RmuL64S1jwMhS2Bk/Tr9Aa/R/StNg0nRrLS7ZVWKzgSBAvTCjH8818afsyaZeeEvGU/ibWNLN2v2do7VN2GSRuCxyCPu5H4177q/xifTLmJbrS4EVyNyhyzY+vSvS+t04u1zyVga09Uj1TFGKr6TqFpq2lwajZsGhnQMvt6irH1rtjJSV0cUouLtIDSUHHqKKZIUUmaWgAooooAKcCMU2gUAJNtKHNFKRnjFFAC5opKM4oAD1ooooAKKKM0AFFJ+dGRQAtOQFjgd/0pvrT48Zzipm7RZUFeSPnr4oytr/j6VJPmihfYgPYL/8AX5qdIEMCxqvygY+lUtUcHx5qW7Kn94w9zmtOwfZYs+zfwTXylWcnUbufcU6aVFKxS0LT4LXVtSkj+WR4IwwHf5jTtSLAHHeptJljmub64RuSqKw9OTTp4fNbHQCtHO6ONU7SOE1mwmuZS48pWH3GcZ2n1A7mn+AtAsND1iW+v3kuLq4bLXE3LH2z2FdbNpyen0xUMtowQBVBK/dyKdOtysuVBTVmY/xe8C3WsEazpMEtyj24juBARuQD7rAd+p71xHw/+GWoXF5b215JdmzikDeffMVEMYbcQgJ6k/zr0pDeRIyxzzRgtnCMRziq08OoTrEZnkkZO7OWrqeLujlWA1LHxF0zw2LyO9069hguwMOq9Je2G9+OvtWXZWltcWqz25V1HGQf0PvVuPT53yZI48ehXNaVlYeVEI1VVBOSEGBXJVmpandSpci5Sz4etwmMjOa6trOOURtjoawrBPKCgda24brYFB5rkk7G6p3MfxJBH8yqoJxXER6Sl1qDbwcA5A7Gu21STzblxjhqzPsoUl0yCKqnKzCVOyOWdbFtWXTku0sEHyyyrksenyjjiuv1nwX4e1nwathoF5ZrqEEgniEjAeY4B4ZiO9Zj2jksyIiSf3torOnsdREobbuwf4eK7adZROSrhvaHmp+GHiyTXrmFrPUnErDfDNIBACOhJzyBk816pf8AhvQtI8E2nhu+K3zxQ7NiDdubrgenWmQWFy0hkM9yjbsn5iRSXOmzTSKAzEjv04rR4lsxjglFnmml+D73TbmaOAn7PI+4WshyIx7Gu00fT5404ABHQdq6my0tFQKy5I6mtGHTURchRXJUrOR0xopGRptu0UitJwap/EGyhvY9IEqlwl+m4fga6GeHA4rJ8Sxf6LGd+Nkyvn0A604SdiJw1RdsrZISI4+Hc4HtWf4t0mCbzIXXdNtJB9TTvDurWl7OZULtj5UJ4HHpWheI02smQksCvOa5m23c9CjC2h0/7PmszS6fPo1ySSi+ZHn24Ir1evHfgnD/AMVHJIvRfNHA6CvY8Y4r6XL5N01c+TzenGNfQTiig0V3nlCfhRn2ozS0AFFFFABSjrScmge9ACn2FFLziigBv4UfhRSHrQAdKUGg9KTpQAtGKMikz7UAAyKM0celH4UALSqSCKbRkDGTSaurDTs7ngPxGs303xzPIx2q0xUn/ZcZFWLRxb2Ean+7gV0fx70syWEWrRL8wGx8eq8iuEmui1jBOrYjdQw9sivl8TT5KrR9xgqvtaEWaPh6DE98+eJGVh/WtNYsOcjOaoaHKm6JY/mWSNiT7g1s7SWxjispL3TK/vka2+7kAHNKbAFfmH5VYUbDUqsW4PSsUzdFBLBFbdtp5hjUYCCtARjbUJiG7BFNSLSKgtVZiQMClMCr0HNW1jIB4qtcHbxihtsFEhYbTwOamQHbnqRUS7W+tWUH7s4HWs5NGsEZU+ftDE+tSxKpPPSmXCkyH09aIm2vyaUWOaZb+xo2GXFDWoU5qxbPlRjkVNMuRgVomzIqJboTkjrUy2UY52inICrc1Orkj0obHZEKWaryBSTRhVwAKtHKrndmqsr5J9KzT1FJWMydCHHHBNZWuwiZPIzjzcr+lbdwNrZJzzxWRfOkmowRY55b6CuuGkTkk9TkPDSrp8ptJCcoSBn1zXTXt4IylxxgKc/lWLrvlx6pGoXa5Izj0qzdufKtI5V+Tdlvp3rG3vI9BSSi2eq/BGxCadPqDJhmG36ljk/yr0Q1geAbE6f4UsoXBEkiebJ7Fv8A61b5PPAr6rC0+Smj4fHVfaVmxtLRRXScYnWj3zS0UAFFApOaAF96UetH1pKAFzRSZooAKQ0ZpRQAfhxRj2oyaOtABRRR3oAM0YNFH40AByKacEe3enYoIoAwfG+nHUvDN9bKu6Tyy6DHcV4Na7XtfsbK2UygGO3avplVBPK5GORXj3iHRINL8RXUaJlVkOBjoG5H6Yrx8wo68x72VYq0XA5bwpaTWOrLbSMzIylo89vUV1c7BG9SaxpH/wBPtJwQgSTafcGtK6zIBzjHevOqR909BNuQ7zSWqaAnvVWKMkj2FWkxgA9K5LHZGRYBYjFSRoWzmo4yM+lWI2XnnHFI1TFZO+OgrCvJGeZwv3QetbGoXUcMJJ64rGSWEwb2Yc8nmqJu7iQkjrWhBkx4xVO28p3BUkg98Gt2KOFYVwwyazlA2hUSMG9hKMXx1qi6nn1NdHqscPk8sK5i81DT4J1ilu4Y5G+6jyAMfwzmnGA5VUXNOnKT+U/fla3Am7B9uK5K8vIxPAY3+fdkV0unTeZbqxbmrasYX1Jmj5pwUYo8wHqaa7DqD14qShspwtZ8r4yPWrkuduaz5sNn2qUtRSZDOSykk89a5u6vY49WaZm5SNuM9637gDyiAQOOua4+GB7zU7twAfLXBU9etdcfhOKT95F20tPNeTUrxvMkcZ24+6K1PDemSeIPENtbbSImcLj0Qct+gNNsVZ4QNnJXGMcV6b8KtJSK1m1OSIByfKi46eprbCUueYYvE+ypNHbIgRVVeAAAB9OKcc96UAevHaj6GvpYqysfISfM7iZooNFMkKOtFGaAFpCaKPegBOnejPFLQKAEHPtRS8UUABFFFA6+1ABRQKOKAF/Gk79aKKAFxSEUfjSigBKWkooAdnjGc+1c3420GXVlF3Zkfao12lM4Eq/410OaMZNZ1aSqRszSjWlSlzI8N16CW3TbcWs0Usci7VeM9frVxWJVdxGOc4r2LUIBd2FxBIquHiZRuGccV4q/7ohS2NuevrXjYnDqmj2sPi3WdmXlYDkYGKDLk9cVUidSOox1P1qQOGPWvKnuevSfctLIc57VOkvHTIqkzBTiq1zepEhx26ms+VyZ1c6iixqiGaEqrHJ9K4zUFvhvtFMihuA6nBH0revNagt1+eVd4GcDnPpWNPqcM8ZmlkC8/dI5/wDrV0QoyOapiImBYeDJNN1OHU4PE2ppIHyyPKWVz6EHiu3h8SeWZIZgwaPriufRRPbK5mKyM3ygngDsfzqLT1jtbgGW63OnPzdCc/5/Oun2WmpyfWHfQ0tZ8UNcXAtQTFwMs3UD29a52Hw/oxvWv0givL6TLNNNKWbGewPT8KuSCB9bt7qSLKIGO/qDk9/QDmszUIJYbyeTT50LTEkqRgL0/KhUkHt3udVotiPN82eUO3QAdFFdRbt5KhQQOK82s9Ub93C0oMgQFmHHHfvV9fETyTeVGr+WflV88GsZ4dnRDFLqeiJJu6/jSSuqg4Nc1pmteZGFk4ccHNaS3O8gg9a5nBxOuM1JFySb5CM8Yqk8mRu6U2aUhc1Vml2xEoetOCMqrHXUwSPDDrVLTNO1GCU6wbGR7C9JCSohIBXjBxUNxO7XLMH+Qphf9o+lfQXhuxTTfDWn6eowsVum4EdzzyPxr1cPhvarU8XE4p0noeU+HtDvtWuhFa27xRfxzSIVVR3PPU163YWkNjZRWtsG8uJQqk9yO59zVgnjGeOwpCff616eHwsaJ5eJxcq4fpR170fjRgV1nIJjHrRRxRQAH60HrRkelH4UAFFH4UH8qAAGiiigAooooAKKKKACjHeiigAooooAKKMmigAopOaMmgBaTmlFFADlbBHYd68N8URPZ61fRsjgwXLD/gLcj+de4YyMZrzL4t2ZgvlvhkLdRAHjqy9c/hiuLGU+aGh24Kpyz1OOjkbO3IG4bs5q1byqW64BrGQsXVy+7I5oN+qSbBghfvY96+enB3Ppqcla5q6rfJbwM7HIUZrlL7W7byyXdmkwCsYPc9Km1y4aW0ZXb5e49q4S/tL6Dy2t1jlKt827POenPtW9CkjmxFZp2RtXNwbu9SPexfAIKevpit2Cw+02IWQbhznccEHP61x3k+J7G9Fxa/Y543X5pDGQVP8Ak1oRSeIJGDTmGTPPykrit5K2xnSjzPU7CPTRawJvu4lfGwHOQF+lMbQ4Zp1mttQiBAJIkHH0/rWNb3t5DBiWxkLeoOasRX15JGVWxlIHTOKh3O2FBM1rO10+yRjPcNcPk8RjjnrUV1b6NId4aaBjj0xketZqHVXOyPT/AJeuWfFQ3VnrcgKSNa25/wB4sf5UuVjlSih2paKWie4sZ4LgglsLgEDvWJZTTwTpDcErHJ8sgxwMHOcDp/SifQNZYr5GsyxOSd/lpiq954bu4bgztf3UnGSWb5jkY4FbQdtzhq07axC51SXTb4QLI7xM/wArqc4znvXeaDqInsopGY5xznvXl+naYYLx4pZZHAO7k5+nWu0sJo2st0QdXUAMPessRTTWhWHqNOzOmubxS4XfjI4FQ+aWVjzwcKPesgNmISyZ3KeCDVmCb9xxncx6+lc0IWZ01J3RpaVHb3WqWcRRm33SIQOvLAV9HS8YRegG0fhxXhPwzsl1Hx3ZRK26O2BupMDgbRgf+PEV7o5LNuPU8172DhaNz5zHSvKw3vzRQTSZruOEWikyfagn6UALRSD8KPwoAB1ozS8+1JQAtHPejmigApcfpSUfjQAYPXNFFFABRQaKACiiigApM0tJzQAtFFFABRRRQAUUUUAArC+IGmnU/C9zHEm+4iHmxD1I6j8RW7RjPXms5x5lYuEuV3Pmaa5WR9qOAAvOD+lZ7yNIrIuN3Un37Yrr/i54XfQde+02Vt/xLr4mQHOFV+pUnt6j61yibChdh8w9sV4eIp8rPosNVU4mXeSyxSGOTdIAuSB0981X0R1u9RJVAI923PZR603xDdLHEz5CgcEZP3e5Ncx4d12SO/MjJiJm3KN3AUdxTpxbjoRVmubU9aSyitE3KzYPBB71Xkt7F5C8TNA5X86q6Rrgv7Uuy7ctgCrN7YTS5mjbkjKjNYO8XqdlNq10WI4/LRc7G7ZqeIwROu8AgckAVx+qWWqW4M8V5OflJKjgA1mjUniiuHOpXXARQCuck9a1jHmKeK5D0a6uofLwiBfU+tZE9xYBzJdXQRzwE71wbz388bJHe3KsSRlgQCvY1o+H9KheJWnmaeQcgs3U96pwsjN4pz2Owtb23ZClqmOe/J/OmyWolHmSEjac5NVIlhsISzKQV5IyMAVmaj4itRHLufyyBleetYqLbIlJJanF+KJzZeKYpN0pwSJAvQjqK6DRLl7i2M0LFmduSDyc+1cR4vv/AD7pJUUIo/5aBiTWx4MvpItPCSHlACjdCc55Ndk4e4jhp1PfOxklfyw8Tn922SuOT7VYabbAG3EN0AHcmqEM3GQw3Z3HHpU3h7TNV8X+J7TQNGJ8x133E2Plgj7sx7cdPU4rGnTcpWR0VqqjE9o/Z/0e4trLUNeuWUi8YQ2wHaJfvEfU4/KvVC3pVPRtOt9J0u1020jAgtolij45IHUn3Jyat4wa9unDkjY8CpU55XDrSe1KTzgUnNaGYZpcn0oNJzQAZ5xS0neloAMCj60dBQOetAB+NFGKKACiiigBRRR0FFAARSGlHIyKDQAlFFFABRRRQAUUvFHFACUfjRRxQAfjRRxRQAUopKZczwWltLdXcqw28MbSzSNwERRkkn6UAc58UJdLXwfLa6m9uDeSLBapIwDSTHkBPVhgmvnieWWC8ksJQrMD8jA/fX1pfhz4iuvjr+0XqGtytIPD3hqylfSLQn5VY/LHIR3ZjuY/gO1aWuaT50strdK8csJZVcdUIPNebjopO7PVy+7Rwnifypbd90nGCgVc/N/9auGQJbXSKr7gw2ndkA89PYV1/iCCayEouHLP1QEfK6j09K841u9lF7GdgDbztQElMYqKCTWhWJk07s9N0HUoX1fHm5jgAVUA4J9vbmvRv+EgsLewWeaYAs21F7mvm7TfESrfTSxJtG9Y1w2duBjOOwrc1PWp7m1it5W2hEKgg9T65qKuGuy6OLsj1q91yG/sp5YQCuGVBjBHua56zYzW3m3ewtKo2jp0rH8N3szaMFdsbkDkdQAP6nFT318BIZZFCAoZI1HGBgAYqFS5dDT26nqzXuHj8wiTCxIi7Avb8e9SW+oWkIVvMVHm4ww+7XOavr9pNZWEMWxnRPKlAPG8ng5rC1K9nt7lsEuH/wBUpOc4zn+VUqTe5DrJbHWanrwuL0Rbn3sNqr2euD8Ra22xhATvTO5W5OM4OPpVCLUJ0vYbjzmHB+ZuzA5xWBrFwLmSe6hLbi7byvQg966KdGKOarWbNO11UyPAZJAY5pCjZOFJ7V2HhplurebcyrcQlU3E4DDNeQXNy720Xy7dkmcg/eI7+1dx4bubq4aCysbczTS87fTPdvStK0EomWHm3I9PN+xeG3tovOuZH8tYwOvv9BX0v+zx4Zt9C8DNfOqvqOpTs91P3kC8Io/2Rk14V4I0CPRbV5ZZzc3knzSzN29l9AP1rrLb4q3Hwq+KWl+E/FNwz+GtY0u3ui5HOnTSMw3D/YOBuB6de1YYPWbsdON0gj6OI5ORTG+lSqUljWWGRZI3UOjqcqynkEH0PrTHGOten1PJGUUUUwCiijFAABRRRxQAZ4ooooAO9FFFABSikpR0oAO/PSikJooAEPygjpS1FbuGjAFS9qAEoopfzoASijijigAopcj0pOKACijjFA5oAKKOc8U/5RC0zsqRoMtIxwq+5PQUANUFmAXkk44Ga+Yv2zPi/psXh27+Hfhq/E97NJ5WsTRH5IEHPkA92Jxux0xj1o/aX/aMg083Xg34e3iyXQUxX2sQsGSEd44D3b1foO2a+OLu7eUZZt2SWJLEliTycnuapRJbZ9V/8E7BGup+NZyf3gt7VeOuN75r2H4x6EbW9XW7ZR9nlO2cL0VuzfQ189/sA6v9l8f6/ppYf6bp6uB6+WxP/s1fZ1/aQX9lNZXUQlhkUqyMPvKazr0FVpnbhavs5JnyprttHfh7eWLJwflK9Qf5V4r460TUNIvc27SG2YgHP8Pt+tfUHjLwrc6FqZgkYtC/NtN/eT0J9RXMaxo1veweW8StzySK8ONR4eVpHs1aMa8bxPlpY5rOZ4Xcbi+Bs5AA5wTVyLUvnRnfajfKp7IfWvUPFnwwW4umuNNl8stlmjwRuP17V554m8La3Zy+RLaMIolwPLwePUmvQhWp1EePPD1KZpTawYlZIplEIjABDHqe9HiDxA11beVCxJSNN+4+g5Arir83Nlb28UjbXOWI2np2BqFWuYYhcTgqpYFA3Vv/AK1aqktzPnkjo9L1lp7a6DsVK5kY4444X9asSajJLcQHco82NSoD/dHOTXLLMZfMSCMx7iS7KcfL9DUb3E5uN3mlNwARuuB0qvZoXtGbclyo/cby4JY8HP5VVh8wWck7/wCqR1i3qR945P8ASp7SwuL+RY9Ksp58DZ5pHBB6n2rt/C/wwvL2QPqNy0MJxuRed2PbtWcqkKe5pClOocBoWiXutagljYweYzOSzt90LnrXvfgXwxBoFv5av59y/wDrZtvLeg+lb/hTwppui2S2thbrGf42I+Y10kOmvLJHbWkJlmlIREUcse1eZiMVKq+SB62GwqpK8i/4D00ax4isrAITGD5kx/uxLyc+xOB+NeW/t7Woi+Jnh/UFI8u60kRqo7eWxB/MN0r6l8D+F18N6YUkKy39wQ1zKPboo/2Rz+NfK/7fVwj+KPCkStmSOwmLc9MuuP5V6+Doeyp3Z5uOqqpLQm/Zl/aFl8ITWvg/xpcvc+G2YR2l8Tuk0/P8J/vRZ7dV96+01miljSWJ0likUPG6HKup5DA9wa/JJH+YdzjGP89q+p/2Tvj5aaTBZfD7xrOYrJX8vTdVd+IAekUuf4M8Bu2eeOa6JK+x56PsU889qXNKiEKDwQeQQcgj1HqKOMkDmkMTNJS8UcUAJRRkUUAFFFHNABjvSGlooAO1KOlJRQAyZgqkmiq+oSbUIHU8UUANsy0Er279UOPrV4HioNYiKSx3aDPOx/6GpIpA6gg8EUAOHX2oo5ooAKRaMmgetACmk7U4D8aqa7qmkaBp51HXtVs9LtB/y2upVjU+wycsfYc0AWGYdxVXVtV03R9Ml1LV7620+xh5knuZAka/ieM+3X2r55+J37WHhvRZzaeCdHfxBIjFZLy7YwW/0QY3tz6gD3r5N+JnxE8W/EHWJNT8TarNdEn91bqSsEC9lROgAosFz6n+Kv7W2h6a82m/D3Tl1i4XK/2leqUt1Pqkf3n/AOBYr5n8d/FLxz40me48R+JL+7BYlLZJDFBEPQIpA/DmuB5zTmYnGapaATGUgELwPTtUOSVwaUHI5pyqG6mi4rHo37M/iSDwz8Y9EvLqQRWtw5tJnJwFWTA/mBX6RWhLRKzY3A49ie9fk1GSjq6sUYHII6gjoR+Nfox+zZ49j8d/DPTrueUHULWMW16ued6cB/xGD+NaQehpBnpGt6RY63prWd7ECrHcrD7yN6j0Irx3xD4Xu9JvPIvApjJJhnA+WUe/o3tXuKjAOcZzzj1qpq9nb6jYyWt3Cssb8FT/AI9jXHisLGrG/U7sPXdNnzjfwiO4CKNoZetZtzp1tcId8SM7DgkV3fjrwtPpk4fa8tmWwswHKegYf1rlfIaLPmdCeo7189Upyoux7lNRqxuclq3gzRb6IR3VnEx3f3cc+tc/qfwr0K7ZmRWQ7eOc4/wr1NQGXEi8/wC1RJbxxyAmMFc8nJqo4mcepEsLB7o8ZPwe04zK5kuRHjG0Hr9a0tP+GWg2bKHtfOkGCu85P/1q9VmWMoFEWT0OPSqdxHGgLIhDe/pVvFz6shYSC6HO22l2llD5dvAiHPRVxWzpSLsDPxgdqikVjIB3PpV/TdOu7y4W1s7d5536KvQe5PYVl71R2Rqoxpo1tLtjcTJFbo8s8vyoiDJY+leweBPCSaJbfbL5EbUJBgkciEf3V9/U1W+HnhaLQLdZ5yJdQlXEkuOEH91f8a7FmG3b0445+6BXt4LBKn70jycXipSfLEhnRVXcB83X/wCtX55/tia1/a/xs1K1jk8yLS40slx03KNzY/P9K+8/Fuv2ugaPeapdyBYrSB7hiT1CKTj8cYr8v/EurTa3r1/q9yzNLeXL3DFu5ZuPyFejJ6WPMmZSD5ueKkJGMdfT29qYWHamjOazTM7HvXwS/aW8V+BbKDQdWto/EOix4WCO5kKzW6/3UcZyv+yfzr6l8C/tB/C/xakajWjot4xwbbVB5YB9BKPkP4tX5winxTSRZ2OQDwQeQfwoGfrVHKktvHcRussEi5SWNg6MPZhwfwpwwBxzX5ieBviZ418EXCz+G/EN9YLkFoBIXt3A7MhyMe1fS/wq/a30m+MOn/ELTDpU5wP7SsULQE+rxdV/4DmgD6lBPpRn2rM8N69oviXThqPh3VrLVbT/AJ62sgkC+zDOVPscVpgE+/ekAUc+tA6EE0ntQAtFFFABQcDrRUN5KEiOaAI7dPtOojPKRDc317UVZ0qEwWuXH7yQ7n/p+lFAFyaNZomifG1xj/69ZNrvjkaCTO5DitrgjOO9U7+Ddi5jB3Lw/wDu+tAEeeKTJHp+Jpmo3mn6Xp73+q6hZ6fZry1xczLGg/4E2BXifxH/AGmPh/4djkt9A8/xNejgeVmK2B/2nYAke6g07Bc9xTLMEVWYt0A5J9a4H4h/GL4c+BEeLXPEUM18BxY6f/pE5PoQvCH/AHsV8VfE/wCPnxB8bpLZ3Oqf2ZprMc2Om/uUYdt7D5n+vFeWh2LGRxhyc8nJP1PWmoiufUvjb9rnXLx5LbwZ4ftNJhJ+S6vj585HqEHyg++TXz54y8Y674n1J9R17V7zVbx+stzJuCj0VegH4VzZk2At/E1QMwI5p2sBJLIXbcxyahY56Um6gAmlcNAIPSg4x70pNGeKQ7h2pwPHAptGexoAXOK93/Y+8ZPoHiu7sDOFjuAriP8A56Y4bHvjFeCtV3QdTudH1e21O0fZPbSCRD9O34jiqi7PUFofq7p12lzbK8bb1K7lP94eoq3tJAzyCOCa8t+DHiuLXPC1hfRHCTxCRVzyhP3l/CvVoisqCRfut2rd6HRo0Z1/YpdQvHIisrDDIRkEfSvMvE3gy4s3efTo3nt25a3PLJ/ueo9q9h8vJ9ahurZZY8MMHsa4sRh41lqjpw+KlTZ89eQjQs0TEjPIx0P+NUWDowIkKkfe44NeteKfCP2m6e8s2EN0ww4x+7lHuB0PvXn+o6PdxSMs9nMjnOF27lb6EccV4FfBypvQ9qniYzWrMOZy5BDZHscCoo7cyy/KDhsj8KtvFGh/eFI1UYYHqCa7Twv4Gm1CISSTxQwDHmtG4d8enHC5HrWdLDTm7WKqYinFbnN6J4fudQnFtZQmVyfnkI+VB9a9e8K+FbTQ7QRwoGlYfvZSPmc/4Vq6RpdppdmltaQ+XGuOepJ9SfWtaGLK54H9K9/DYSNJJs8TE4uU9FsU0iCAH1qrqEywxkk49a1LlljQsR0HArh/F946W8m1uANzkfyr0E7nJHufP37Ynjw2ng+TRLabE+qyCIAHkQodzH8SFH418eBiRmu4+OXiSXxL8QL6cuTBbMYIVzwqjr+ZrhQflxWM3qZTd2LkUE80lHepsTcXmijvRSAVT2PQ04jng1H3p4NNAavhnxFrnhrUEvtB1a+0y4U58y1mKH8ccH8a+i/hv+1l4p0wxW3jGwt/ENqAA08YFvdKPXP3XP1xXy935pyyEHgmnZCdz9K/AXxu+GXjSSK20zxCllqEg4stRH2eTP8AdDH5GPsCa9ClPlthsg9cEf5zX5Mx3LIMAkn1zz/9avU/hZ8efH3gNo7e11BtX0hfvadfsZI8dwjfeQ+4zQ12BPufomv1pe9eC+A/2qPhxraxReII7/w1csAGaVDPb59mXLAe7AV7doOsaNr9h9v0HVrHVLYjPm2k6ygfXB4/GpsFy2SAKrov2m8Cf8s4/mc+vtT52+Q9ffAz/KprGBoIcOT5jne47D0FAy0Tznv0/CikGT1/CigCfkDpTo8YywBXuDTAfemnI6UAfBX7aHhnxN4Z+IzXuo6rqOqaHqmZdNluZWZYMfegx0G3t6jFeAvKWOC2c+nUV+oHxj8B6b8SfAd/4Z1LEckg8yyuSMm2nX7r/TsR3Br8yvFegav4W8RXvh/W7R7XUbGUxTxEfxA9Qe6kcg9CDVxl0E0UVbB4HSmFyCeaF5AyeDSMMHimKwm7PWmN1p4HWmkc8UmxiHA4pRR36UHrUoBOtLSDpS9aYCUh55pScnFKMjjigY09aXFLjpTgAKEB9ifsd6mdQ8Dpab/ntpjET6N1H6EV9RaJM6xqGBGeCPQ18T/sOaukfizVNEmcBLiJZkUnuDhj/wCg19y2dpsjU4yejf4it29DaGxeiG5R605kIbJ5+lEQWNSznaOpJ4wP6V8g/tW/tKMstz4K+HOo7dpMeo6tCeT2McLfzf8AAd6xbsQz0b9of9oLw18PI5dF0kQa34mwVNsrZhtveVh3/wBkc+uK+F/GHj7xd4r1eTU9a1y9nmcnaolKpGCfuqoOAPasGWQys0kjM7scszNksfc1EFBJxUNXG5voSfbrxic3E5+sjf41s+E/FPibw7qseoaFrd/p90hyJIZyM/UZwR7VjRoAMkH8qBMyDCqB+FCVtibvqfcHwE/ae0zW5YNC+I4ttL1FyEh1OMYt5yeMSD/lm3v933r6gQxvEskTq8ZUMGU5DA9Dn096/H57h2AVjlc5xivo79l39oXUPA8kHhvxjdS3vhdyFhkYl5bD3Xu0fqvUdqq+obn3JqSlo2PX/PSvPfiJLFYeGtTu5GA8q3d8nthSa9AtL7T9X0231LTbuG7tLhBJDNE+5JFPcH+leIftdaodC+FGqyBwsl2giTB6ljjH5E1snoaLRH5/6jObm+uJyc+ZKz5+pzVcdKDxxSjpWPUx6iUClpcUEjRRx3pelLxUlDevSnA880GkyKYDiKTp2o7UuRjmmmJiDAqRWIx0pn0FAPGDTuK1yz5hXDIcVqeHvEer6Dfx3+i6ne6ZdI3yzWkxjI/AcfhisVSOFz1Ndx8Ffh3q3xN8d2nh3Tg8UHEt/dBci1gB+Zj7noB3JFHMOx9f/sheKviR460O81nxjeW93osDCGwnktgk88wPzksPvKo4J9a9+AHbGOvFU/Dujab4f0Kx0PSLVbbT7CBYbeJeAFAxn3J6k1dAOOufr1NQ9wAg8UUuOaKBkmPagil447ntRzg5/GgCNUHJyPavCf2tvgkvxC0E+J/D9uD4n02E/u1GPt0I58v/AHx/Cfwr3jkD0FSqxHQAntSA/IORHRykgZXUkEMMEEcEEetRkjivsz9sz4Fx3EF38R/B9lm4TMus2cS/6wd7hQO/94d+tfGLOPSruJi7sim5XdSbs9qTORjApMEBPPFGTnmg9aTFIYo5OKU+gpBxS96YAO9OA7UDpSY7mmSKBzyaUcc0gOKUEEcjmn1A9A/Z31t9B+MGgXnmBI5LkQS56FH4I/MCv07gubeDTjc3cscUUceZHdsKoA5J9q/Ii1uXtriOeFtskTB1PowOR/Kv0H8H6tqfxE8P6S91cb7GSwjl+zx8JJJtGWY/xYOeK0S5kaQeljj/ANpv4ieL/EmjT6J4Hhms9CIIubxSUmu17qg/hj/U18g2PhbXNTaddP06SRoVJdQuM49M9TX6Kz+E1/s5IDAu1lAYYzXHXHhez0uVIILaOI7izFVxnvzQ6Rq2mrH5+uHRiroUYcEEYwe9LAfnr6F/ag+GUcFq/jvRYVjjDKupQKMDJ4WUDt6MPofWvnyzx5vzdKxasY2syw64HA/WqshwcZ5q7dgC3DAjGao8dCeO/wBKQ2XtA0TVNdupINMtJLhoozLIVHCKO5/MVYuLC6srn7PdQSCTIUKV7n2r7A/Zu+HsXhn4YRXF9Ao1TXwtzPuX5o4QD5cf5En/AIEPStuX4VaTqutxzSWEbBG3lsV0QpaXNKdkjzf4C+KPFvw7tLcwiW/0eVg1xYSk7V9Wi/uvj8DWn+3Z4v03WvBnhJdJuDJDqEj3BDcMAgxhh2OW/SvZtZ8M6ZpWiMDCgSJdx4xxXxl+1BfQz+PYdPtWHk2dqvC8AO3Lcdv4aJqxU2rHk7UopKUdKwSObqApaQUv4UxC4GD603gHml7UjdaAE3Z4xQMCl/CjNSyhaKTvmlB5oExec8CjBpASTwans4Jbq7itraGSeeaQRxRRqWZ2JwAoHUk8UAiz4d0bVPEGuWWi6NZyXl/fSiGCGMZLsTx9B3z261+k/wAA/hdp/wAK/BEWkQtHPqtyFl1S7A/10uPuD/YXoPzrkf2V/ghD8NtGXxBr8Mcviu+i+cHkWMTc+Up/vH+Ij6V7iBjj86Bjjn070nFHvS9BQAlFL3FFAEg6UdBg0oJzRzgUAN6nHalzj8aTOPwpelACEEg9ORg5GQRXxV+1t+z0dJku/HngWwJ04ky6lpsK5Nt3MsY/559yP4fpX2qDRtBJJAORggjII9KAPx8BxTh9K+w/2nv2ZjLLeeMvhzZDJDTXmjRLjJ6s8A/Ux/lXyAYnTcrqVZTghuCD6EUAR0owadtGPocUHBNACYopCODR2oAXvxR170g9qX61SAQ/Wk79aXk0hyaCROh5r7m/Yk15NS+FQs3wbjSLuS3PqY2w6n82I/CvhrB7V9D/ALDGvNZeOtY8PO5C6lYGWIZ48yLkfiQx/Kqg7MuO591BRJHE3qMcelc14u0wFftSrjA54roNIk83TraTjBUfypmuKr6XMGP8JrZs2WrPF/iVYabc/CrxKmtM0dgLN5JmQ4ZcYKY/4FtH418CRxSP9xRk45r6n/bA8Xmz0HTfA1nIRJfEXl9g/wDLMHEafQncT/uivmsR7QuRzj1rB6hNamfN5xi2shAU84Ndn8BPCH/CbfEzTNIkKfZUf7TchmxujQgkAd8nA+hNYF2A9qG2guvBO2r/AMNPFEng3x/pHia2z/oVyryqD9+Po6/98k/pSS1MmrH6NT2BHkLEgRFIVFA4UAYAHsBxW7plkkMY4+bac0aVPZatY2d9ZMHtrmNZ4XBzlGGR/PFXym1VI9CK6lK6LWx5d8e9SGm+GpwrYaQKg/Egf1r8+vHeovq/i/U7923GScjP0+X+lfYn7WWsmLS5FR8LF85PpgHH/j2K+Indndnc5ZiWP41jVeopvRDeByelLTTyaUGszMO9KDzRSDrQSLSd6DQKCgNJSkUEZpWAKN3PAoHWrOk6bf6vqVvpul2c15eXMgjhghUs8jE4AAFICO1hluJ47a3iklllcIkaLuZ2PAAHdia+6v2UfgAngiKDxn4wt1fxNKmbW1cBhp6sPvHsZSP++frVv9mX9nqz+Hwt/FHipIr3xSyZii+9Fp+RztPRpOxboOgr6BPfvmgBc85Ofxo70UDkk0AL6UnPek3e1KCOhoAUdaKM46d6KAJetLnpSdiaU9T6UAMP3j+tKOtJSj3oAQ9Pqc0gHTNLxyKB36UAGSOQcYPJ96+dP2kv2brDxs9z4n8Fww6b4kbLz2gwkF+eufRJD69D3r6Lx0pCO1AH5I63pGp6JqtzpWr2NxY31tJsmt50KOh9CDVAlc1+nvxn+EPhD4o6aItbtjb6nFHttdTgUCaIejf3077T718C/Gj4PeMfhhqZj1q0Nzpkj4ttTtwWgm9s/wALf7J5oA88JGDTM+9NJ4xR2oAcCc4zmlyN1Nz9aUe1O4CjPelFApQOetMkcuM113wi8QHwr8SdB1xGIW2vE8zBxlG+Vs+2G/SuQOKfHzwDjPQ56GqiM/VjwhKsulCJG3Ikh2EfxL2P5Vn/ABA1i10bQr28v5hDawxvJK5OAFUZ/wDrfU1wv7Nni6PXfhtol7LIBJ9lEMozk+ZH8n5kAH8a8q/bw8clU0/wTYzBWuF+2X2w/wDLPOI0/EhiR7Crk9DeErHzd458UXXjTx1e+ILwnEr/ALpOyRjhF/Ln6k1nM7uSODg8+wqlYLiNm9eM1ZUHy+M8jk1mhXbJbZ12SKcYOQRmsd3VHIPPP51rQoSSSDnnGKx71Ctyw560mRI++v2JfGS+I/hXBpM0u690B2tHG7JMTfNG3/oY/CvdjIPsbS5HCk1+ff7E3ih9C+M9vpjzFbXWoHtZFzxvA3o31G0j/gVfdPiDUltPDc0u8KdnNax2HE+Qf2rtZLaRdRlstc3YhUZ/hGWJ/wDHRXzIxJOce9euftNap9o8R2WmhjmGJriQZ/ikPA/AL+teSL1FZy1Yp7iYPXFANKevFJnHSkSC9TS4wOuaTkc0CgAPrQKXvR6frQAlLz25oAz6gfrXunwD/Zz8TfEJ4NZ1lZdB8Mn5xczJ+9ul9IUPUH+8eKVwPL/h34G8TeP/ABFHonhnTZL25f5pGxiOBO7yP0VR719+/s/fA3w98K7AXn7vU/EkqbLjUmThMjlIQfur6nqa7nwD4K8M+AtCXQ/C2mRWFquGkYcyzN/fkfqx9zXQgc5pANb/AD9aXsDSnjFIOtAB2pev8qT1pccUAHIGfwxSY460vrScd6ABcEY9KKB6dxRQBP8A5+tL39qKKAGN7HvQOpoooADQM5INFFABQevNFFABkc+9VtSs7LVLCaw1K0gvbK4QpLBcIHjkB7EHrRRQB8qfG39ki1vWuNZ+Gs62k5y76PcyYjPPSKQ/d78Nx2FfJHivw1rvhTWZdH8RaVd6ZfRDLQ3CbWx/e9wex70UUAZJU+lPReKKKaAUAgelGOaKKYCH0o3YPHpRRRcD379mDxiumaBqGlXFw0aW94lwnPQSDacf98j8685+OniM+J/ijrureb5kbTLFEewVFC4HtkGiinJ+6UmcxZACBVwT3NXFGAAAcGiiktihHHGcnI4way9QXo/Q56UUUPYUjR+Hupvo3jnQ9UR9htr6FyfRd4B/Qmvv34ga/FJpjW+/Ak+Y+wJB/kaKK1pbCifBHxJ1f+3PG+qairExvOVjz2VeB/KueoorIl7ig8UYoooATFJg0UVLAdj8a6z4bfDjxj8Q9TNj4W0aa9CMBNcH5IIfd3PA+neiigD7K+Cn7MXhTwc8Gq+LDD4l1tCGWN0/0SBvUIeXI9W/CvoUMemcADAxxj6eg9qKKAA8/XPNHtRRQAGkHWiigBeOvfNAzmiigAHSjjNFFABj86KKKAP/2Q==" alt="Portrait of Md Lokman Hossain">
+        <figcaption class="portrait-cap">Waco, Texas</figcaption>
+      </figure>
+    </div>
+
+    <h3 style="margin-top:36px">What I believe about schools</h3>
+    <div class="beliefs">
+      <div class="belief"><span class="n">01</span><p><strong>Trust comes before results.</strong>When teachers feel supported, they take risks for their students, and the students notice.</p></div>
+      <div class="belief"><span class="n">02</span><p><strong>Every child should be seen.</strong>Inclusion is not a program. It is how a school decides who matters, every day.</p></div>
+      <div class="belief"><span class="n">03</span><p><strong>Technology should serve people.</strong>AI earns a place in schools only when it makes learning fairer, not just faster.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section id="research">
+    <h2>Research</h2><hr class="rule">
+    <h3>How do school leaders in developing nations build strong learning environments?</h3>
+    <p>Using Bangladesh as a case, I study how principals align institutional goals, teacher development, and school culture when resources are limited, and which leadership practices make the biggest difference for students.</p>
+    <h3>What does responsible, equitable AI look like in a P–12 school?</h3>
+    <p>At Baylor, I contribute to research on how schools adopt AI tools, and on the policies leaders need so that these tools widen opportunity instead of deepening gaps.</p>
+    <h3>How can curriculum and teacher growth move forward together?</h3>
+    <p>As a headmaster, I saw that a new curriculum only works when teachers grow along with it. I am interested in professional development models that connect instruction, pedagogy, and leadership.</p>
+    <ul class="tags">
+      <li>P–12 Educational Leadership</li><li>Educational Policy</li><li>Curriculum &amp; Instruction</li><li>AI in Education</li><li>EdTech</li><li>Teacher Development</li>
+    </ul>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section id="publications">
+    <h2>Publications</h2><hr class="rule">
+    <ol class="pubs">
+      <li>
+        <span class="pub-title">Enhancing Institutional Goals and Learning Environments: The Critical Role of Educational Leadership in Developing Nations, with a Focus on Bangladesh</span><span class="status">Under review</span><br>
+        <strong>Md Lokman Hossain</strong>. <em>International Journal of Educational Development.</em>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <h2>Experience</h2><hr class="rule">
+
+    <div class="job current">
+      <div class="job-top"><h3>Graduate Research Assistant</h3><span class="dates">Aug 2026 – Present</span></div>
+      <div class="org">Baylor University · Waco, Texas</div>
+      <ul>
+        <li>Review and synthesize research on P–12 school leadership and education policy.</li>
+        <li>Prepare and analyze survey data for leadership studies.</li>
+        <li>Contribute to research on equitable and responsible AI use in schools.</li>
+        <li>Help develop manuscripts and conference presentations.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Headmaster</h3><span class="dates">Aug 2017 – Jul 2026</span></div>
+      <div class="org">Novation Model School · Dhaka, Bangladesh</div>
+      <ul>
+        <li>Led and mentored the teaching team, with regular in-house training and classroom observations to raise teaching quality.</li>
+        <li>Managed the annual budget, staffing, recruitment, admissions, and daily operations, keeping the school financially sound.</li>
+        <li>Modernized instructional plans and introduced new teaching methods to improve student performance.</li>
+        <li>Built an inclusive, safe culture with student wellbeing and mental-health support at its center.</li>
+        <li>Strengthened partnerships with parents and the community, and launched extracurricular programs for leadership, teamwork, and creativity.</li>
+      </ul>
+      <p class="reflect">Being a headmaster taught me that a school runs on trust.</p>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Senior Teacher in English</h3><span class="dates">Mar 2011 – Aug 2017</span></div>
+      <div class="org">National Ideal School · Dhaka, Bangladesh</div>
+      <ul>
+        <li>Taught English grammar and literature using differentiated, interactive lessons that built critical thinking.</li>
+        <li>Tracked student progress and kept families informed through regular parent-teacher meetings.</li>
+        <li>Coordinated after-school activities in leadership and social-emotional skills.</li>
+        <li>Supported school administration when needed by the head teacher.</li>
+      </ul>
+      <p class="reflect">A child who believes they can learn usually does.</p>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Lecturer in English</h3><span class="dates">Sep 2009 – Mar 2011</span></div>
+      <div class="org">Bakila Fazil (Degree) Madrasha · Chandpur, Bangladesh</div>
+      <ul>
+        <li>Delivered lectures and led discussions for degree-level students.</li>
+        <li>Designed course materials, syllabi, and assessments; gave feedback and academic advising.</li>
+        <li>Served on curriculum review and faculty committees.</li>
+      </ul>
+      <p class="reflect">Preparation earns respect, but listening earns trust.</p>
+    </div>
+  </section>
+
+  <!-- ============ BACKGROUND ============ -->
+  <section id="background">
+    <h2>Background</h2><hr class="rule">
+    <div class="bg-grid">
+      <div class="bg-block">
+        <h3>Education</h3>
+        <ol>
+          <li>Bachelor of Education (B.Ed), First Class, 2016<small>National University, Gazipur, Bangladesh</small></li>
+          <li>Bachelor of Laws (LLB), 2009<small>National University, Gazipur, Bangladesh</small></li>
+          <li>M.A. in English, 2007<small>Islamic University, Kushtia, Bangladesh · Thesis: “The Role of Women in Lalon Shah’s Mystic Songs”</small></li>
+          <li>B.A. (Honors) in English, 2006<small>Islamic University, Kushtia, Bangladesh</small></li>
+        </ol>
+      </div>
+      <div class="bg-block">
+        <h3>Honors &amp; Certifications</h3>
+        <ol>
+          <li>CITI Program research ethics certification, 2026</li>
+          <li>Advanced Research Techniques in Social Science (SPSS &amp; STATA), 2025<small>BER, University of Dhaka</small></li>
+          <li>GRE General 325/340 · TOEFL iBT 90 · IELTS 7.0</li>
+          <li>NTRCA Teacher Certification, Secondary &amp; Higher Secondary, 2008</li>
+          <li>Recognized volunteer for flood relief as a Rover Scout, Bangladesh Scouts</li>
+          <li>Emergency-trained volunteer, Bangladesh Red Crescent Society</li>
+        </ol>
+      </div>
+      <div class="bg-block bg-full">
+        <h3>Skills</h3>
+        <ul class="tags">
+          <li>Strategic planning</li><li>Whole-school improvement</li><li>Curriculum development</li><li>Teacher training &amp; mentoring</li><li>Crisis &amp; risk management</li><li>Staff recruitment &amp; retention</li><li>Community partnerships</li><li>Student behavior &amp; wellbeing</li><li>Survey research</li><li>SPSS &amp; STATA</li><li>Public speaking</li><li>Microsoft Office</li><li>Photoshop</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="contact-card">
+      <h2>Let’s talk</h2>
+      <p>I welcome conversations about doctoral supervision, research collaboration, and school-leadership partnerships. If you work on leadership, policy, or AI in schools, I would love to hear from you.</p>
+      <a class="big" href="mailto:lokman_hossain2@baylor.edu">lokman_hossain2@baylor.edu</a>
+      <div class="row">
+        <a href="https://www.linkedin.com/in/md-lokman-hossain-ma-ab5344340/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:hossain.lokmaniu@gmail.com">Personal email</a>
+        <a href="https://lokman-portfolio-backend.onrender.com/public/uploads/2cd6b5dd-4f45-421b-b539-3fa48bdb7ef2.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr">2026</span> Md Lokman Hossain · P–12 Educational Leadership, Baylor University</footer>
+
+<script>
+  // Career journey: one lesson per stop
+  const lessons = [
+    ["Preparation earns respect, but listening earns trust.", "Lecturer in English · Bakila Fazil (Degree) Madrasha, Chandpur"],
+    ["A child who believes they can learn usually does.", "Senior Teacher in English · National Ideal School, Dhaka"],
+    ["A school runs on trust. When teachers feel supported, they take risks for their students.", "Headmaster · Novation Model School, Dhaka"],
+    ["Nine years of decisions taught me what to ask. Research is teaching me how to answer.", "Graduate Research Assistant · Baylor University, Waco"]
+  ];
+  const tabs = document.querySelectorAll('.stops button');
+  const lt = document.getElementById('lessonText'), lw = document.getElementById('lessonWhere');
+  function show(i){
+    tabs.forEach(t => t.setAttribute('aria-selected', t.dataset.i == i));
+    lt.textContent = lessons[i][0]; lw.textContent = lessons[i][1];
+  }
+  tabs.forEach(t => t.addEventListener('click', () => show(+t.dataset.i)));
+  show(2);
+
+  // Highlight the current section in the nav
+  const links = document.querySelectorAll('nav a');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('section[id]').forEach(s => obs.observe(s));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
